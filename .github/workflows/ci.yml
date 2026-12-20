@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Strings table is up to date
+        shell: bash
+        run: |
+          python tools/gen_i18n.py
+          git diff --exit-code -- src/i18n/data.rs
+      - name: Test
+        run: cargo test --locked
+      - name: Build
+        run: cargo build --release --locked
