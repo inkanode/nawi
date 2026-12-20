@@ -1,0 +1,38 @@
+#define VS_VERSION_INFO 1
+#define VOS_NT_WINDOWS32 0x00040004L
+#define VFT_APP 0x00000001L
+
+// Tray icons: "-dark" is for a dark taskbar (light ink), "-light" for a light one.
+1 ICON "nawi.ico"
+2 ICON "tray-on-dark.ico"
+3 ICON "tray-paused-dark.ico"
+4 ICON "tray-blocked-dark.ico"
+5 ICON "tray-on-light.ico"
+6 ICON "tray-paused-light.ico"
+7 ICON "tray-blocked-light.ico"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "0C0A04B0"
+        BEGIN
+            VALUE "CompanyName", "InkaNode"
+            VALUE "FileDescription", "Nawi"
+            VALUE "FileVersion", "0.1.0"
+            VALUE "InternalName", "Nawi.exe"
+            VALUE "LegalCopyright", "InkaNode"
+            VALUE "OriginalFilename", "Nawi.exe"
+            VALUE "ProductName", "Nawi"
+            VALUE "ProductVersion", "0.1.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0C0A, 1200
+    END
+END
